@@ -1,0 +1,3 @@
+.price_cache/
+volatile_stock_backtest_results.xlsx
+__pycache__/
